@@ -1,0 +1,16 @@
+A manifest file has the following structure:
+
+**manifest.json:**
+
+    {
+       "PluginName" : "[PluginName]",
+       "PluginDescription": "[PluginDescription]",
+       "ToolbarURL": "PLUGINLOCATION/toolbar.json",
+       "Scripts": [ 
+          "PLUGINLOCATION/[script1].js",
+          "PLUGINLOCATION/[script2].js",
+          ...
+          "PLUGINLOCATION/[scriptn].js"
+       ],
+       "Panel": "PLUGINLOCATION/[PanelDisplay].html"
+    }
